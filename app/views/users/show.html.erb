@@ -1,0 +1,12 @@
+<div class="max-w-xl mx-auto mt-10 p-6 bg-white rounded shadow">
+  <h1 class="text-2xl font-bold text-gray-800 mb-4">User Profile</h1>
+
+  <div class="p-4 bg-gray-100 rounded">
+    <p class="text-lg text-blue-600 font-semibold">Username: <%= @user.username %></p>
+    <p class="text-sm text-gray-700">Email: <%= @user.email %></p>
+  </div>
+
+  <div class="mt-4">
+    <%= link_to "← Back to Users", users_path, class: "text-blue-500 underline hover:text-blue-700" %>
+  </div>
+</div>
